@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natsukashii — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Natsukashii, developed by Dominic Keone.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --surface: #ffffff;
+      --text: #1d1d1f;
+      --secondary: #6e6e73;
+      --border: #d2d2d7;
+      --accent: #0071e3;
+      --accent-soft: rgba(0, 113, 227, 0.08);
+      --badge-bg: rgba(52, 199, 89, 0.14);
+      --badge-text: #1f7a34;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --surface: #1c1c1e;
+        --text: #f5f5f7;
+        --secondary: #98989d;
+        --border: #38383a;
+        --accent: #2997ff;
+        --accent-soft: rgba(41, 151, 255, 0.14);
+        --badge-bg: rgba(48, 209, 88, 0.16);
+        --badge-text: #5ee27f;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      background-color: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--badge-text);
+      background: var(--badge-bg);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 32px;
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+    }
+
+    .meta {
+      font-size: 14px;
+      color: var(--secondary);
+      margin: 0;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 16px;
+    }
+
+    .summary {
+      background: var(--accent-soft);
+      border-color: transparent;
+    }
+
+    h2 {
+      font-size: 19px;
+      line-height: 1.3;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      margin: 0 0 10px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .path {
+      font-weight: 600;
+    }
+
+    nav.links {
+      display: flex;
+      gap: 16px;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--secondary);
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 28px 16px 48px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      .card {
+        padding: 20px;
+        border-radius: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="eyebrow">Data Not Collected</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Natsukashii &middot; Developer: Dominic Keone &middot; Effective Date: December 23, 2026</p>
+    </header>
+
+    <section class="card summary">
+      <h2>The Short Version</h2>
+      <p>
+        <strong>Natsukashii does not collect, store, or transmit your personal data to external servers.</strong>
+        There are no user accounts, no analytics SDKs, no advertising trackers, and no third-party tracking
+        or data brokers in the app.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>1. Data Collection &amp; Tracking</h2>
+      <p>
+        Natsukashii is designed to work privately on your device. I do not collect names, email addresses,
+        listening history, usage analytics, device identifiers, diagnostics, or location data.
+      </p>
+      <ul>
+        <li><strong>No Accounts:</strong> You never need to create an account or sign in to a developer server.</li>
+        <li><strong>No Analytics or Trackers:</strong> Natsukashii contains no third-party analytics, crash-reporting, or advertising SDKs.</li>
+        <li><strong>No External Developer Servers:</strong> The developer does not operate a backend service that receives or stores your library or activity.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Apple Music &amp; Media Library Access</h2>
+      <p>
+        When you choose to connect your music library, Natsukashii uses Apple’s on-device
+        <strong>MusicKit</strong> and <strong>MediaPlayer</strong> frameworks to browse and play your
+        Apple Music library, playlists, albums, artists, and tracks.
+      </p>
+      <ul>
+        <li>Your media library metadata is read on-device solely to render menus, search results, Cover Flow, and playback controls inside the app.</li>
+        <li>Your library contents are never uploaded to or shared with the developer.</li>
+        <li>Optional Apple Music catalog searches and album artwork lookups communicate directly with Apple’s services (such as MusicKit and the iTunes Search API) and are governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple’s Privacy Policy</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Local Storage &amp; Imported Audio</h2>
+      <p>
+        Everything Natsukashii saves stays strictly on your device inside the app’s private sandbox:
+      </p>
+      <ul>
+        <li><strong>Preferences &amp; Appearance:</strong> Display mode, themes, finishes, clicker sound, wheel haptics, shuffle/repeat settings, and similar preferences are stored locally via <code>UserDefaults</code>.</li>
+        <li><strong>Duo Queue State:</strong> Optional Duo listening session settings and queue state are stored locally on-device.</li>
+        <li><strong>Imported Audio &amp; Cached Artwork:</strong> Audio files you import from Files are copied into the app’s local Documents folder, and downsampled album artwork thumbnails are cached locally on-device.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Optional Local Network Access (Duo)</h2>
+      <p>
+        Natsukashii includes an optional, local-first <strong>Duo</strong> listening feature built with
+        Apple’s <code>Network</code> framework. Local network discovery remains completely off until you
+        explicitly choose to host or join a nearby session. Session traffic travels directly between nearby
+        devices on your local network and is never routed through external servers operated by the developer.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Managing Permissions &amp; Deleting Data</h2>
+      <p>
+        You stay in full control of your permissions and local data at all times:
+      </p>
+      <ul>
+        <li>
+          <strong>Revoke Apple Music Access:</strong> Go to
+          <span class="path">iOS Settings &rarr; Privacy &amp; Security &rarr; Media &amp; Apple Music &rarr; Natsukashii</span>
+          and turn off access.
+        </li>
+        <li>
+          <strong>Revoke Local Network Access:</strong> Go to
+          <span class="path">iOS Settings &rarr; Privacy &amp; Security &rarr; Local Network &rarr; Natsukashii</span>
+          and turn off access.
+        </li>
+        <li>
+          <strong>Delete All Local Data:</strong> Because Natsukashii stores preferences, themes, queue state,
+          cached artwork, and imported files solely on your device, <strong>deleting the app removes all local data</strong>.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Children’s Privacy</h2>
+      <p>
+        Because Natsukashii does not collect personal data from anyone, it does not knowingly collect
+        personal information from children.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        If this Privacy Policy changes in a future update, the updated policy and effective date will be
+        posted at this same page.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contact</h2>
+      <p>
+        If you have any questions about this Privacy Policy or Natsukashii, please contact Dominic Keone at
+        <a href="mailto:dkeonedev@gmail.com">dkeonedev@gmail.com</a>.
+      </p>
+    </section>
+
+    <nav class="links" aria-label="Related pages">
+      <a href="support.html">Support &amp; FAQ</a>
+    </nav>
+
+    <footer>
+      &copy; 2026 Dominic Keone. Natsukashii is an independent app and is not affiliated with or endorsed by Apple Inc.
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natsukashii — Support</title>
+  <meta name="description" content="Support, FAQ, and troubleshooting for Natsukashii.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --surface: #ffffff;
+      --text: #1d1d1f;
+      --secondary: #6e6e73;
+      --border: #d2d2d7;
+      --accent: #0071e3;
+      --accent-soft: rgba(0, 113, 227, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --surface: #1c1c1e;
+        --text: #f5f5f7;
+        --secondary: #98989d;
+        --border: #38383a;
+        --accent: #2997ff;
+        --accent-soft: rgba(41, 151, 255, 0.14);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      background-color: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-size: 32px;
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+    }
+
+    .meta {
+      font-size: 14px;
+      color: var(--secondary);
+      margin: 0;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 16px;
+    }
+
+    .highlight {
+      background: var(--accent-soft);
+      border-color: transparent;
+    }
+
+    h2 {
+      font-size: 19px;
+      line-height: 1.3;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      margin: 0 0 12px;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 18px 0 6px;
+    }
+
+    h3:first-of-type {
+      margin-top: 4px;
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .path {
+      font-weight: 600;
+    }
+
+    nav.links {
+      display: flex;
+      gap: 16px;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--secondary);
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 28px 16px 48px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      .card {
+        padding: 20px;
+        border-radius: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Natsukashii Support</h1>
+      <p class="meta">Help, FAQ &amp; Troubleshooting &middot; Developer: Dominic Keone</p>
+    </header>
+
+    <section class="card highlight">
+      <h2>Need Help?</h2>
+      <p>
+        For bug reports, questions, or feedback, email
+        <a href="mailto:dkeonedev@gmail.com?subject=Natsukashii%20Support">dkeonedev@gmail.com</a>.
+        When reporting an issue, please include your iPhone model, iOS version, and a brief description of
+        what happened (for example, whether it occurred with Apple Music or an imported audio file).
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>My Apple Music library isn’t showing up</h3>
+      <p>
+        Open <span class="path">iOS Settings &rarr; Privacy &amp; Security &rarr; Media &amp; Apple Music</span>
+        and make sure <strong>Natsukashii</strong> is turned on. Then return to the app and tap
+        <strong>Settings &rarr; Apple Music</strong> (or <strong>Sync Apple Music</strong> in the Music menu)
+        to refresh your library.
+      </p>
+
+      <h3>Which audio file formats can I import locally?</h3>
+      <p>
+        You can import audio files directly from the Files app using <strong>Music &rarr; Import Music</strong>.
+        Supported formats include MP3, M4A, M4B, WAV, FLAC, AAC, AIFF/AIF, and CAF.
+        Duplicate files are detected automatically so they aren’t added twice.
+      </p>
+
+      <h3>Playback won’t start or stalls on an Apple Music track</h3>
+      <ul>
+        <li>Check your internet connection or whether the track is downloaded for offline listening.</li>
+        <li>Verify your Apple Music subscription is active and that the track is available in your region.</li>
+        <li>If audio was interrupted by a call, Siri, or disconnecting headphones, press Play to resume.</li>
+      </ul>
+
+      <h3>How do I switch between Classic and Vinyl playback?</h3>
+      <p>
+        Go to <strong>Settings &rarr; Display Mode</strong>, or press and hold the center button on the
+        click wheel while on Now Playing or the turntable screen.
+      </p>
+
+      <h3>Duo isn’t finding my other iPhone</h3>
+      <ul>
+        <li>Make sure both iPhones are on the same local Wi-Fi network.</li>
+        <li>Confirm <strong>Local Network</strong> access is enabled for Natsukashii in <span class="path">iOS Settings &rarr; Privacy &amp; Security &rarr; Local Network</span>.</li>
+        <li>Enable <strong>Duo Mode</strong> in <strong>Settings</strong>, then explicitly tap Host or Join to start a session.</li>
+      </ul>
+
+      <h3>How do I remove all my local data?</h3>
+      <p>
+        Natsukashii stores preferences, themes, Duo queue state, cached artwork, and imported files locally
+        on your device. Deleting the app removes all local data.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Privacy</h2>
+      <p>
+        Natsukashii does not collect personal data, require an account, or use analytics or ad trackers.
+        Read the full <a href="index.html">Privacy Policy</a> for details.
+      </p>
+    </section>
+
+    <nav class="links" aria-label="Related pages">
+      <a href="index.html">Privacy Policy</a>
+    </nav>
+
+    <footer>
+      &copy; 2026 Dominic Keone. Natsukashii is an independent app and is not affiliated with or endorsed by Apple Inc.
+    </footer>
+  </main>
+</body>
+</html>

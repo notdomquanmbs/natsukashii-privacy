@@ -181,8 +181,8 @@
 
     <section class="card summary">
       <h2>At a glance</h2>
-      <p>You can use Natsukashii to play your own audio without creating a Natsukashii account. Natsukashii does not send your library, listening history or Duo activity to the developer. It has no advertising, analytics or third-party crash reporting SDKs and does not track you across apps or websites.</p>
-      <p><strong>Some information leaves your device.</strong> Apple handles music and artwork requests. Hosting Duo makes a temporary service visible on your local network. The current Join screen cannot complete pairing. If you contact support, the developer receives your email.</p>
+      <p>You can use Natsukashii to play your own audio without creating a Natsukashii account. Natsukashii does not send your library or listening history to the developer. It has no advertising, analytics or third-party crash reporting SDKs and does not track you across apps or websites.</p>
+      <p><strong>Some information leaves your device.</strong> Apple handles music and artwork requests. If you contact support, the developer receives your email.</p>
     </section>
 
     <section class="card">
@@ -190,33 +190,29 @@
       <p>On iPhone and iPad, with your permission, Natsukashii reads music library information including songs, artists, albums, playlists, artwork and identifiers. It uses this information to build your library, play music and show what is playing. The app checks Apple Music authorization and subscription features. You may need your own Apple Music subscription for catalog playback.</p>
       <p>Catalog searches send your search terms to Apple. Apple also handles library requests, playback and related account activity. See <a href="https://www.apple.com/legal/privacy/data/en/apple-music/">Apple Music &amp; Privacy</a>.</p>
       <p>For imported audio, Natsukashii reads embedded covers on your device. It does not send imported filenames, song titles, artists, album names or audio to artwork lookup services. If no artwork is available, the app shows a placeholder.</p>
-      <p>For library and catalog music on iPhone and iPad, the app uses artwork from your device’s media library or an authorized Apple Music item. Displaying a cover can request an image from Apple’s servers, which receive network information such as your IP address. A Duo artwork link alone does not trigger a download. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+      <p>For library and catalog music on iPhone and iPad, the app uses artwork from your device’s media library or an authorized Apple Music item. Displaying a cover can request an image from Apple’s servers, which receive network information such as your IP address. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
       <p>The app provides playback information to system media controls. People who can see your Lock Screen or connected playback displays may see track details and artwork.</p>
     </section>
 
     <section class="card">
-      <h2>2. Optional Duo sessions</h2>
-      <p>Turning on Duo Mode alone does not start discovery. Choosing Host starts a local Bonjour service with a random identifier. Nearby devices may see that service and system network identifiers. The app does not advertise your device name, room label or invitation key. Copy Code puts only the four-character room label on your clipboard.</p>
-      <p><strong>Pairing is unavailable through the current screen.</strong> Join requires a private, single-use invitation, but the screen only accepts a room label. Entering that label does not start browsing or grant access. Hosting alone does not share songs.</p>
-      <p>The Duo protocol requires an authenticated, encrypted local connection before sharing. It uses no developer relay. Each host invitation expires after two minutes if unused. A disconnect ends that connection’s authorization. A new connection needs a fresh invitation.</p>
-      <p>If paired, guests receive a neutral host label, room label, participant count, playback state, position, update time and details of the playing non-imported track and session additions. The app does not automatically share your library. Share Queue can include a selected queue of up to 48 entries, including imported tracks. Details can include titles derived from filenames, artists, albums, durations, temporary track references, catalog IDs and artwork links. Duo does not transfer audio files or account credentials.</p>
-      <p>Guests are read-only by default. Queue edits and playback commands require a separate host grant and apply to shared entries. Listen Along starts off in each room and uses the guest’s own authorized music account. Closing the sheet does not end hosting. Use End Session or Leave Room to disconnect. Other participants may keep details they received, and edits may remain in the host’s player.</p>
+      <h2>2. Nearby listening</h2>
+      <p>Version 1.0 supports standalone listening. Duo is disabled. The app does not advertise or search for nearby sessions, request Local Network access for Duo or share playback information with other listeners through Duo.</p>
     </section>
 
     <section class="card">
       <h2>3. Storage, retention and deletion</h2>
       <ul>
         <li>The app copies selected audio into Documents/Library. It also checks for audio in Documents, the older ImportedAudio folder and app resources. It reads audio metadata, calculates a local fingerprint to detect duplicates and checks file changes. Deleting the original does not delete the imported copy. These files can be included in device backups.</li>
-        <li>Display, vinyl and Duo preferences persist locally. The working library index, playback queue, ratings and active room state are held in memory. When you leave or end a session, the app clears the shared snapshot and track aliases. A copied room label may remain on the clipboard.</li>
+        <li>Display and vinyl preferences persist locally. The app holds the working library index, playback queue and ratings in memory.</li>
         <li>The app keeps library and catalog covers in memory for display. It can store resized copies of embedded covers in its local cache. Older cached images may remain until the app or operating system clears them. The system also manages local diagnostic logs, which can include playback timing, device audio state and errors.</li>
-        <li>You can revoke Media &amp; Apple Music or Local Network access in your device’s privacy settings where available. This does not erase previously saved files or Apple’s records. To remove local app data on iPhone or iPad, choose Delete App. Offloading keeps documents and data. On Mac, removing the app may leave its data container and preferences. Contact support for help removing them. Keep a separate copy of any imports you want to retain. Manage backups and Apple account data separately.</li>
+        <li>You can revoke Media &amp; Apple Music access in your device’s privacy settings where available. This does not erase previously saved files or Apple’s records. To remove local app data on iPhone or iPad, choose Delete App. Offloading keeps documents and data. On Mac, removing the app may leave its data container and preferences. Contact support for help removing them. Keep a separate copy of any imports you want to retain. Manage backups and Apple account data separately.</li>
       </ul>
     </section>
 
     <section class="card">
       <h2>4. Website and support</h2>
       <p>The <a href="https://notdomquanmbs.github.io/natsukashii-privacy/">privacy page</a> and <a href="https://notdomquanmbs.github.io/natsukashii-privacy/support.html">support page</a> open outside the app. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> logs visitor IP addresses for security.</p>
-      <p>If you email <a href="mailto:dkeonedev@gmail.com">dkeonedev@gmail.com</a>, the developer receives your email address, message and any attachments to respond to your request. Support correspondence may remain in the mailbox. Contact the developer about retention or deletion. Please avoid sending private audio, room codes or unredacted logs. You can use the same address for privacy questions or to request access, correction or deletion of correspondence. The developer cannot remotely delete files on your device, data on another participant’s device or records held by Apple.</p>
+      <p>If you email <a href="mailto:dkeonedev@gmail.com">dkeonedev@gmail.com</a>, the developer receives your email address, message and any attachments to respond to your request. Support correspondence may remain in the mailbox. Contact the developer about retention or deletion. Please avoid sending private audio or unredacted logs. You can use the same address for privacy questions or to request access, correction or deletion of correspondence. The developer cannot remotely delete files on your device or records held by Apple.</p>
     </section>
 
     <nav class="links" aria-label="Related pages">

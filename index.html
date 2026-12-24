@@ -174,114 +174,49 @@
 <body>
   <main class="container">
     <header>
-      <span class="eyebrow">Data Not Collected</span>
+      <span class="eyebrow">Natsukashii</span>
       <h1>Privacy Policy</h1>
-      <p class="meta">Natsukashii &middot; Developer: Dominic Keone &middot; Effective Date: December 23, 2026</p>
+      <p class="meta">Natsukashii &middot; Developer: Dominic Keone &middot; Version 1.0</p>
     </header>
 
     <section class="card summary">
-      <h2></h2>
-      <p>
-        <strong>Natsukashii does not collect, store, or transmit your personal data to external servers.</strong>
-        There are no user accounts, no analytics SDKs, no advertising trackers, and no third-party tracking
-        or data brokers in the app.
-      </p>
+      <h2>At a glance</h2>
+      <p>You can use Natsukashii to play your own audio without creating a Natsukashii account. Natsukashii does not send your library, listening history or Duo activity to the developer. It has no advertising, analytics or third-party crash reporting SDKs and does not track you across apps or websites.</p>
+      <p><strong>Some information leaves your device.</strong> Apple handles music and artwork requests. Hosting Duo makes a temporary service visible on your local network. The current Join screen cannot complete pairing. If you contact support, the developer receives your email.</p>
     </section>
 
     <section class="card">
-      <h2>1. Data Collection &amp; Tracking</h2>
-      <p>
-        Natsukashii is designed to work privately on your device. I do not collect names, email addresses,
-        listening history, usage analytics, device identifiers, diagnostics, or location data.
-      </p>
+      <h2>1. Music and artwork</h2>
+      <p>On iPhone and iPad, with your permission, Natsukashii reads music library information including songs, artists, albums, playlists, artwork and identifiers. It uses this information to build your library, play music and show what is playing. The app checks Apple Music authorization and subscription features. You may need your own Apple Music subscription for catalog playback.</p>
+      <p>Catalog searches send your search terms to Apple. Apple also handles library requests, playback and related account activity. See <a href="https://www.apple.com/legal/privacy/data/en/apple-music/">Apple Music &amp; Privacy</a>.</p>
+      <p>For imported audio, Natsukashii reads embedded covers on your device. It does not send imported filenames, song titles, artists, album names or audio to artwork lookup services. If no artwork is available, the app shows a placeholder.</p>
+      <p>For library and catalog music on iPhone and iPad, the app uses artwork from your device’s media library or an authorized Apple Music item. Displaying a cover can request an image from Apple’s servers, which receive network information such as your IP address. A Duo artwork link alone does not trigger a download. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+      <p>The app provides playback information to system media controls. People who can see your Lock Screen or connected playback displays may see track details and artwork.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Optional Duo sessions</h2>
+      <p>Turning on Duo Mode alone does not start discovery. Choosing Host starts a local Bonjour service with a random identifier. Nearby devices may see that service and system network identifiers. The app does not advertise your device name, room label or invitation key. Copy Code puts only the four-character room label on your clipboard.</p>
+      <p><strong>Pairing is unavailable through the current screen.</strong> Join requires a private, single-use invitation, but the screen only accepts a room label. Entering that label does not start browsing or grant access. Hosting alone does not share songs.</p>
+      <p>The Duo protocol requires an authenticated, encrypted local connection before sharing. It uses no developer relay. Each host invitation expires after two minutes if unused. A disconnect ends that connection’s authorization. A new connection needs a fresh invitation.</p>
+      <p>If paired, guests receive a neutral host label, room label, participant count, playback state, position, update time and details of the playing non-imported track and session additions. The app does not automatically share your library. Share Queue can include a selected queue of up to 48 entries, including imported tracks. Details can include titles derived from filenames, artists, albums, durations, temporary track references, catalog IDs and artwork links. Duo does not transfer audio files or account credentials.</p>
+      <p>Guests are read-only by default. Queue edits and playback commands require a separate host grant and apply to shared entries. Listen Along starts off in each room and uses the guest’s own authorized music account. Closing the sheet does not end hosting. Use End Session or Leave Room to disconnect. Other participants may keep details they received, and edits may remain in the host’s player.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Storage, retention and deletion</h2>
       <ul>
-        <li><strong>No Accounts:</strong> You never need to create an account or sign in to a developer server.</li>
-        <li><strong>No Analytics or Trackers:</strong> Natsukashii contains no third-party analytics, crash-reporting, or advertising SDKs.</li>
-        <li><strong>No External Developer Servers:</strong> The developer does not operate a backend service that receives or stores your library or activity.</li>
+        <li>The app copies selected audio into Documents/Library. It also checks for audio in Documents, the older ImportedAudio folder and app resources. It reads audio metadata, calculates a local fingerprint to detect duplicates and checks file changes. Deleting the original does not delete the imported copy. These files can be included in device backups.</li>
+        <li>Display, vinyl and Duo preferences persist locally. The working library index, playback queue, ratings and active room state are held in memory. When you leave or end a session, the app clears the shared snapshot and track aliases. A copied room label may remain on the clipboard.</li>
+        <li>The app keeps library and catalog covers in memory for display. It can store resized copies of embedded covers in its local cache. Older cached images may remain until the app or operating system clears them. The system also manages local diagnostic logs, which can include playback timing, device audio state and errors.</li>
+        <li>You can revoke Media &amp; Apple Music or Local Network access in your device’s privacy settings where available. This does not erase previously saved files or Apple’s records. To remove local app data on iPhone or iPad, choose Delete App. Offloading keeps documents and data. On Mac, removing the app may leave its data container and preferences. Contact support for help removing them. Keep a separate copy of any imports you want to retain. Manage backups and Apple account data separately.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>2. Apple Music &amp; Media Library Access</h2>
-      <p>
-        When you choose to connect your music library, Natsukashii uses Apple’s on-device
-        <strong>MusicKit</strong> and <strong>MediaPlayer</strong> frameworks to browse and play your
-        Apple Music library, playlists, albums, artists, and tracks.
-      </p>
-      <ul>
-        <li>Your media library metadata is read on-device solely to render menus, search results, Cover Flow, and playback controls inside the app.</li>
-        <li>Your library contents are never uploaded to or shared with the developer.</li>
-        <li>Optional Apple Music catalog searches and album artwork lookups communicate directly with Apple’s services (such as MusicKit and the iTunes Search API) and are governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple’s Privacy Policy</a>.</li>
-      </ul>
-    </section>
-
-    <section class="card">
-      <h2>3. Local Storage &amp; Imported Audio</h2>
-      <p>
-        Everything Natsukashii saves stays strictly on your device inside the app’s private sandbox:
-      </p>
-      <ul>
-        <li><strong>Preferences &amp; Appearance:</strong> Display mode, themes, finishes, clicker sound, wheel haptics, shuffle/repeat settings, and similar preferences are stored locally via <code>UserDefaults</code>.</li>
-        <li><strong>Duo Queue State:</strong> Optional Duo listening session settings and queue state are stored locally on-device.</li>
-        <li><strong>Imported Audio &amp; Cached Artwork:</strong> Audio files you import from Files are copied into the app’s local Documents folder, and downsampled album artwork thumbnails are cached locally on-device.</li>
-      </ul>
-    </section>
-
-    <section class="card">
-      <h2>4. Optional Local Network Access (Duo)</h2>
-      <p>
-        Natsukashii includes an optional, local-first <strong>Duo</strong> listening feature built with
-        Apple’s <code>Network</code> framework. Local network discovery remains completely off until you
-        explicitly choose to host or join a nearby session. Session traffic travels directly between nearby
-        devices on your local network and is never routed through external servers operated by the developer.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>5. Managing Permissions &amp; Deleting Data</h2>
-      <p>
-        You stay in full control of your permissions and local data at all times:
-      </p>
-      <ul>
-        <li>
-          <strong>Revoke Apple Music Access:</strong> Go to
-          <span class="path">iOS Settings &rarr; Privacy &amp; Security &rarr; Media &amp; Apple Music &rarr; Natsukashii</span>
-          and turn off access.
-        </li>
-        <li>
-          <strong>Revoke Local Network Access:</strong> Go to
-          <span class="path">iOS Settings &rarr; Privacy &amp; Security &rarr; Local Network &rarr; Natsukashii</span>
-          and turn off access.
-        </li>
-        <li>
-          <strong>Delete All Local Data:</strong> Because Natsukashii stores preferences, themes, queue state,
-          cached artwork, and imported files solely on your device, <strong>deleting the app removes all local data</strong>.
-        </li>
-      </ul>
-    </section>
-
-    <section class="card">
-      <h2>6. Children’s Privacy</h2>
-      <p>
-        Because Natsukashii does not collect personal data from anyone, it does not knowingly collect
-        personal information from children.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>7. Changes to This Policy</h2>
-      <p>
-        If this Privacy Policy changes in a future update, the updated policy and effective date will be
-        posted at this same page.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>8. Contact</h2>
-      <p>
-        If you have any questions about this Privacy Policy or Natsukashii, please contact Dominic Keone at
-        <a href="mailto:dkeonedev@gmail.com">dkeonedev@gmail.com</a>.
-      </p>
+      <h2>4. Website and support</h2>
+      <p>The <a href="https://notdomquanmbs.github.io/natsukashii-privacy/">privacy page</a> and <a href="https://notdomquanmbs.github.io/natsukashii-privacy/support.html">support page</a> open outside the app. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> logs visitor IP addresses for security.</p>
+      <p>If you email <a href="mailto:dkeonedev@gmail.com">dkeonedev@gmail.com</a>, the developer receives your email address, message and any attachments to respond to your request. Support correspondence may remain in the mailbox. Contact the developer about retention or deletion. Please avoid sending private audio, room codes or unredacted logs. You can use the same address for privacy questions or to request access, correction or deletion of correspondence. The developer cannot remotely delete files on your device, data on another participant’s device or records held by Apple.</p>
     </section>
 
     <nav class="links" aria-label="Related pages">
